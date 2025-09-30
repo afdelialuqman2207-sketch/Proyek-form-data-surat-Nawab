@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>INPUT DATA SURAT</h1>
+
+    <form action="outputsurat.html">
+        <div>
+            <label for="kategori_surat">Kategori Surat:</label>
+            <select id="kategori_surat" name="kategori_surat">
+                <option value="" disabled selected>-- Pilih Kategori --</option>
+
+                <option value="undangan">Surat Undangan</option>
+                <option value="tugas">Surat Tugas</option>
+                <option value="keputusan">Surat Keputusan (SK)</option>
+                <option value="edaran">Surat Edaran</option>
+                <option value="keterangan">Surat Keterangan</option>
+                <option value="nota_dinas">Nota Dinas</option>
+            </select>
+        </div>
+
+        <br>
+
+        <div class=group">
+            <label for="tanggal_surat">Tanggal Surat Dikeluarkan:</label>
+            <input type="date" id="tanggal_surat" name="tanggal_surat">
+        </div>
+        <br>
+
+        <div>
+            <label for="nomor-surat">No. Surat :</label>
+            <input type="text" id="nomor-surat" name="nomor-surat" value="001/NAWAB/IX/2025">
+        </div>
+        <br>
+        <div>
+            <label for="perihal">Perihal :</label>
+            <input type="text" id="perihal" name="perihal">
+        </div>
+        <br>
+        <div>
+            <label for="tujuan">Kepada Yth. :</label>
+            <input type="text" id="tujuan" name="tujuan">
+        </div>
+        <br>
+        <div>
+            <label for="isi">Isi Surat :</label>
+            <textarea id="isi" name="isi" rows="10"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="tujuan">Jabatan :</label>
+            <input type="text" id="tujuan" name="tujuan">
+        </div>
+        <br>
+        <div>
+            <label for="tujuan">Nama Lengkap Penandatangan :</label>
+            <input type="text" id="tujuan" name="tujuan">
+        </div>
+        <br>
+        <div>
+            <label for="tujuan">Nip :</label>
+            <input type="text" id="tujuan" name="tujuan">
+        </div>
+
+        <button class="btn">Lihat tampilan</button>
+
+        <br>
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+body {
+    background-color: #FCF4D7;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+h1 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #D4A373;
+    font-style: italic;
+    font-size: 2.5em;
+    text-align: center;
+    width: 100%;
+}
+
+form {
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 650px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #E7C8A0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #D4A373;
+}
+
+/* output */
+.kop-surat {
+    display: flex;
+    align-items: center;
+    padding-bottom: 2px;
+    justify-content: center;
+    line-height: 0.9;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.identitas {
+    margin: 0 0 1px 0;
+    color: #000000;
+    text-align: center;
+}
+
+.identitas h2,
+.identitas h3,
+.identitas p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.div-output {
+    width: 21cm;
+    min-height: 29.7cm;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    margin: 20px 0;
+    padding: 1cm 1.5cm;
+    box-sizing: border-box;
+}
+
+.h2-out {
+    font-size: 1.9em;
+}
+
+.garis {
+    border-top: 1px solid #000000;
+    border-bottom: 1px solid #000000;
+}
+
+/* HEADER SURAT */
+
+.group-header {
+    font-size: 1em;
+    line-height: 2;
+}
+
+.header-kiri {
+    border-collapse: collapse;
+    width: 70%;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 3%;
+}
+
+.tgl-kanan {
+    text-align: right;
+}
+
+/* ISI SURAT */
+.ttd-area {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    line-height: 0.5;
+
+}
+
+.jabatan-ttd {
+    height: 125px;
+}
+
+.btn-output {
+    width: 30%;
+    padding: 12px;
+    background-color: #E7C8A0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-output:hover {
+    background-color: #D4A373;
+}
